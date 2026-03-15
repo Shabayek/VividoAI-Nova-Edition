@@ -98,11 +98,39 @@
 - MP3 output format
 - Fallback for Sonic unavailability
 
-### Amazon Rekognition (Face Detection)
+### Amazon Rekognition (Image Analysis)
 - Automatic face detection
 - Bounding box extraction
 - Actor identification
 - Character consistency verification
+- Object detection and labeling
+- Scene understanding
+- Visual element extraction
+- Image quality assessment
+
+## 🖼️ Image Understanding & Analysis
+
+### Visual Recognition
+- **Face Detection**: Identify and extract faces from images
+- **Object Detection**: Recognize objects, scenes, and elements
+- **Scene Understanding**: Analyze composition and visual structure
+- **Character Extraction**: Isolate and identify characters in images
+- **Bounding Box Analysis**: Precise location mapping of visual elements
+
+### Image Analysis Features
+- **Actor Library Integration**: Extract character descriptions from images
+- **Visual Signature Extraction**: Identify key visual characteristics
+- **Consistency Verification**: Ensure character appearance across scenes
+- **Composition Analysis**: Understand spatial relationships and layout
+- **Style Detection**: Identify visual style and aesthetic elements
+- **Quality Assessment**: Evaluate image quality and usability
+
+### Image-to-Scene Workflow
+- **Upload Images**: Import reference images
+- **Automatic Analysis**: Extract visual elements and descriptions
+- **Scene Generation**: Create scenes based on image analysis
+- **Character Consistency**: Maintain appearance from reference images
+- **Style Matching**: Apply detected styles to generated content
 
 ## 🎨 Creative Tools
 
@@ -297,6 +325,7 @@
 
 - **100% AWS-Powered**: Uses only Amazon services
 - **Multi-Modal AI**: Text, image, audio, video generation
+- **Advanced Image Understanding**: Rekognition-powered visual analysis
 - **Production-Ready**: Deployed and live
 - **User-Friendly**: Intuitive interface for non-technical users
 - **Scalable**: Handles multiple concurrent generations

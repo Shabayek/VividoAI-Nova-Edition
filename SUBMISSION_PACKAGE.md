@@ -25,7 +25,7 @@ VividoAI_Nova_Hackathon/
 │   ├── novaService.ts      # Amazon Nova API
 │   ├── novaSonicService.ts # Text-to-speech
 │   ├── novaActService.ts   # Scene editing
-│   ├── didService.ts       # Video animation
+│   ├── didService.ts       # Optional D-ID Video animation
 │   └── voiceCommandParser.ts
 ├── hooks/                  # React custom hooks (2 files)
 │   └── useVoiceDirector.ts

@@ -1,7 +1,3 @@
-<div align="center">
-<img width="1200" height="475" alt="Vivido AI Banner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
-
 # Vivido AI Nova - Amazon Nova-Powered Visual Narrative Director
 
 Vivido AI Nova is a cutting-edge, multi-modal application designed to transform text and concepts into rich, cinematic visual narratives. **Powered entirely by Amazon Nova foundation models**, it orchestrates intelligent scene generation, visual analysis, expressive narration, and interactive storytelling—all within a unified, intuitive workspace.

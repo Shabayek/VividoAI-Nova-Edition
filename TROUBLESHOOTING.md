@@ -23,7 +23,7 @@ npm run dev
 
 **Solution:** Vite will automatically try the next available port. You can also specify a port:
 ```bash
-npm run dev -- --port 5173
+npm run dev -- --port 3000
 ```
 
 ### 3. AWS Credentials Not Working
