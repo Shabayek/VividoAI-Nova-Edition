@@ -99,7 +99,7 @@ export function App() {
   const [presentationIndex, setPresentationIndex] = useState<number | null>(null);
 
   const [agentContext, setAgentContext] = useState<{ scene: Scene; index: number } | null>(null);
-  const [targetLang, setTargetLang] = useState<Language>(SUPPORTED_LANGUAGES[0]);
+  const [targetLang, setTargetLang] = useState<Language>(SUPPORTED_LANGUAGES.find(l => l.code === 'en-ruth') || SUPPORTED_LANGUAGES[0]);
   
   const [showLangModal, setShowLangModal] = useState(false);
   const [pendingLang, setPendingLang] = useState<Language | null>(null);
