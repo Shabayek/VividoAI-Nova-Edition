@@ -97,6 +97,8 @@ User Input
     ↓
 Nova Lite (Text Analysis)
     ↓
+Rekognition (Image Analysis)
+    ↓
 Nova Canvas (Image Generation)
     ↓
 Polly (Audio Synthesis)
@@ -108,10 +110,11 @@ Scene Card (Display)
 
 1. **Sonic Brainstorm** - AI conversation with auto-narration
 2. **Scene Generation** - Create multiple scenes from brainstorm
-3. **Multi-language** - Translate stories to 20+ languages
-4. **Video Generation** - Create animated videos with Nova Reel
-5. **Actor Management** - Maintain character consistency
-6. **Voice Commands** - Control app with voice
+3. **Image Analysis** - Rekognition-powered visual understanding and face detection
+4. **Multi-language** - Translate stories to 20+ languages
+5. **Video Generation** - Create animated videos with Nova Reel
+6. **Actor Management** - Maintain character consistency with automatic face detection
+7. **Voice Commands** - Control app with voice
 
 ## Performance Tips
 

@@ -103,7 +103,7 @@ bash deploy.sh
 ### AWS Services
 - Amazon Bedrock (Nova models)
 - Amazon Polly (Text-to-speech)
-- Amazon Rekognition (Face detection)
+- **Amazon Rekognition (Image analysis & face detection)**
 - Amazon S3 (Storage)
 - Amazon CloudFront (CDN)
 
@@ -142,7 +142,8 @@ bash deploy.sh
 
 ### Scene Generation
 - Text-to-scene conversion
-- Automatic visual analysis
+- Automatic visual analysis with Rekognition
+- Image understanding and object detection
 - Image generation with Nova Canvas
 - Audio narration with Polly
 - Visual consistency

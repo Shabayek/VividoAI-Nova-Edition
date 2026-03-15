@@ -9,6 +9,7 @@ Vivido AI is a multi-modal AI visual narrative platform that leverages Amazon No
 ### 🎬 Scene Generation
 - **Text Analysis**: Uses Nova Lite for scene description analysis
 - **Image Generation**: Creates cinematic visuals with Nova Canvas
+- **Image Understanding**: Analyzes images with Amazon Rekognition for visual elements
 - **Audio Narration**: Generates natural speech with Amazon Polly
 - **Video Creation**: Produces animated videos with Nova Reel
 
@@ -16,6 +17,7 @@ Vivido AI is a multi-modal AI visual narrative platform that leverages Amazon No
 - **Sonic Brainstorm**: Real-time conversation-based scene ideation with audio responses
 - **Nova Act Agent**: Intelligent scene editing and refinement
 - **Scene Analysis**: Automatic visual signature extraction for consistency
+- **Image Analysis**: Rekognition-powered face detection, object recognition, and scene understanding
 - **Multi-language Support**: Translate stories to 20+ languages with localized audio
 
 ### 🎨 Creative Controls
@@ -47,7 +49,7 @@ Vivido AI is a multi-modal AI visual narrative platform that leverages Amazon No
   - Nova Canvas - Image generation
   - Nova Reel - Video generation
 - **Amazon Polly** - High-quality speech synthesis
-- **Amazon Rekognition** - Face detection for actor management
+- **Amazon Rekognition** - Image analysis, face detection, object recognition, scene understanding
 - **Amazon S3** - Asset storage and video hosting
 - **Amazon CloudFront** - CDN for fast delivery
 - **AWS IAM** - Secure credential management

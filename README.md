@@ -6,13 +6,14 @@ Vivido AI Nova is a cutting-edge, multi-modal application designed to transform 
 
 -   **Amazon Nova Integration:** Leverages Nova Lite for intelligent reasoning and text generation, Nova Canvas for image generation, and Amazon Polly for text-to-speech.
 -   **Multi-Modal Storytelling:** Generate complete storyboards including analyzed visuals, structured narratives, and dynamic scene descriptions.
+-   **Image Understanding & Analysis:** Powered by Amazon Rekognition for face detection, object recognition, scene understanding, and visual element extraction.
 -   **Sonic Brainstorm:** Real-time, voice-activated story creation with auto-narration powered by Amazon Polly.
 -   **Cinema Mode & Screen Recording:** Create immersive cinematic viewing experiences with your stories.
--   **Global Actor Management:** Maintain visual consistency by defining and reusing character descriptions across scenes.
+-   **Global Actor Management:** Maintain visual consistency by defining and reusing character descriptions across scenes with automatic face detection.
 -   **Multi-Language Support:** Instant translation and localized narration for a global audience (supports 20+ languages).
 -   **YouTube SEO Kit:** Automatically generate optimized titles, descriptions, and tags for sharing your creations.
 -   **Versatile Export Options:** Export your projects as PDFs, complete project bundles (ZIP), or formatted narratives.
--   **Agentic Scene Analysis:** Get intelligent scene breakdowns and visual state signatures powered by Nova reasoning.
+-   **Agentic Scene Analysis:** Get intelligent scene breakdowns and visual state signatures powered by Nova reasoning and image analysis.
 
 ## Configuration
 
@@ -37,7 +38,7 @@ The app requires AWS credentials for Bedrock access. Click the "KEY" button in t
      - **Amazon Nova Sonic** – Text-to-speech
      - **Amazon Polly** – High-quality speech synthesis (fallback)
 -   **Cloud:** AWS Bedrock API for Nova model access
--   **Additional Services:** Amazon Rekognition (face detection), Amazon S3 (storage), Amazon CloudFront (CDN)
+-   **Additional Services:** Amazon Rekognition (image analysis & face detection), Amazon S3 (storage), Amazon CloudFront (CDN)
 -   **Utilities:** JSZip (Bundling), jsPDF & html2canvas (PDF Generation), @hello-pangea/dnd (Drag and Drop)
 
 ## Run Locally
